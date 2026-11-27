@@ -14,7 +14,7 @@ const workerConfig: WorkerConfig = {
       method: 'GET',
       target: 'https://gsljuhzrnzqsfvhitkox.supabase.co/rest/v1/',
       tooltip: 'veloceon 保活与状态监控',
-      expectedCodes:,
+      expectedCodes: Array.of(401),
       timeout: 10000,
     },
     {
@@ -23,7 +23,7 @@ const workerConfig: WorkerConfig = {
       method: 'GET',
       target: 'https://vjhrckjwayuobusqzasu.supabase.co/rest/v1/',
       tooltip: 'veloceon 保活与状态监控',
-      expectedCodes:,
+      expectedCodes: Array.of(401),
       timeout: 10000,
     },
   ],
