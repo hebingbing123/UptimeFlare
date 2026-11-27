@@ -7,3 +7,6 @@ compatibility_flags = [ "nodejs_compat" ]
 binding = "UPTIMEFLARE_D1"
 database_name = "uptimeflare"
 database_id = "f8ac8f68-637a-41e7-aa1b-19fc22b46fed"
+
+[triggers]
+crons = ["0 */12 * * *"]
